@@ -1,7 +1,7 @@
 import json
 
 # filepath: c:\Project\Sing\games\sommar2025.json
-file_path = r"c:\Project\Sing\games\sommar2025.json"
+file_path = r"c:\Project\Sing\games\jul2026.json"
 
 def update_song_numbers(file_path):
     # Read the file as plain text

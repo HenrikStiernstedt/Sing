@@ -85,7 +85,7 @@ var vm = new Vue({
         "isSung": false
       },
       "savegame": "game",
-      "loadQuestions": "paris2025",
+      "loadQuestions": "jul2026",
       "QuestionListNumber": 0,
       "questionList": [{
         "songNumber": 1,
